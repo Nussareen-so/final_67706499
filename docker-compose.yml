@@ -1,0 +1,11 @@
+phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: phpmyadmin_67706499
+    restart: always
+    ports:
+      - "8888:80"
+    environment:
+      PMA_HOST: db
+      MYSQL_ROOT_PASSWORD: root
+    depends_on:
+      - db
